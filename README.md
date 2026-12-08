@@ -13,12 +13,13 @@ Best used to decide what is worth building before you commit. It turns interview
 - Durable needs are separated from one-off requests
 - You choose the target opportunity before any solutions are drafted
 - Ideas get a confidence score and a test that could disprove them
+- Start a new board, or paste an existing board link to add new transcripts, with a summary of what changed for you to approve
 
 The tree follows Teresa Torres' opportunity solution tree. Confidence scoring loosely follows Itamar Gilad's Confidence Meter.
 
 ### Status
 
-Early draft. An earlier version of this workflow was run once on public reviews. The skill as written has not been tested end to end, and the transcript and redaction steps have never been run. Check redactions yourself before sharing anything.
+Early draft. An earlier version of this workflow was run once on public reviews. The skill as written has not been tested end to end, and the transcript, redaction and board update steps have never been run. Check redactions yourself before sharing anything.
 
 ### Use it
 

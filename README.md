@@ -17,16 +17,11 @@ Best used to decide what is worth building before you commit. It turns interview
 
 The tree follows Teresa Torres' opportunity solution tree. Confidence scoring loosely follows Itamar Gilad's Confidence Meter.
 
-### Example
+### MOCK Figjam Diagram
 
 ![Example opportunity solution tree with evidence key, confidence rubric and change log](docs/opportunity-tree-example.jpg)
 
-Built by hand in FigJam with a made-up product, people and quotes to show the intended format. It is not output from a run of the skill, and not real research.
-
-### Status
-
-Early draft. An earlier version of this workflow was run once on public reviews. The skill as written has not been tested end to end, and the transcript, redaction and board update steps have never been run. Check redactions yourself before sharing anything.
 
 ### Use it
 
-Copy the `skills/discovery-opportunity-tree` folder into `~/.claude/skills/` for Claude Code. Building the board needs a Figma connector; without one, you get the tree as a document.
+Copy the `skills/discovery-opportunity-tree` folder into `~/.claude/skills/` for Claude Code. 

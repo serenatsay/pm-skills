@@ -74,14 +74,14 @@ Show the opportunities, recommend a target with the reason and the closest alter
 Give the target about three distinct ideas. Score each out of 10 on how strong the evidence is that it will work, loosely following Gilad's Confidence Meter:
 - up to 0.1: opinion, including ideas Claude or the team came up with
 - 0.1 to 0.5: assessment such as estimates and reviews
-- 0.5 to 3: data, with anecdotes at the low end
+- 0.5 to 3: data (anecdotes 1.0 or less, market data 1.0 to 3.0)
 - above 3: only with real test results
 
 Evidence that a problem exists is not evidence that a given solution works. Say the scores are judgment calls. Write each idea as a testable hypothesis, with the result that would disprove it, and give it the cheapest next test that would change the score.
 
 ## 7. Build the board
 
-If a Figma connector is available, load its required skills, then create a FigJam file containing the tree, a change log and an evidence key that lists every source ID processed and each quote (ID, speaker placeholder, date, short quote, link, flags, rules, coverage limits). Color thin opportunities. Screenshot the board and fix cut-off text or crossing connectors.
+If a Figma connector is available, load its required skills, then create a FigJam file containing the tree, a change log and an evidence key that lists every source ID processed and each quote (ID, speaker placeholder, date, short quote, link, flags, rules, coverage limits). Add a confidence rubric panel showing the out of 10 bands from step 6, so readers can check each score. Color thin opportunities. Screenshot the board and fix cut-off text or crossing connectors.
 
 Without Figma, give the same tree and key as a document.
 

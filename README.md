@@ -8,7 +8,6 @@ Claude skills for product management work.
 
 Best used to decide what is worth building before you commit. It turns interview transcripts, reviews and feedback into an opportunity solution tree in FigJam.
 
-- A decision and next step at the top, in plain words
 - Opportunities trace to real quotes, with weak or disputed evidence labeled
 - No solutions until enough people describe the problem; otherwise you get a research plan
 - Each idea shows its proof today, the proof needed to build and why, and when to stop

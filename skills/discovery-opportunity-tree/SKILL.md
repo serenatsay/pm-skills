@@ -96,14 +96,13 @@ Never recommend building on opinion alone. Show current and target score side by
 ## 7. Build the board
 
 Write for someone who has not seen the research:
-- Start with a decision box: what to do next, and what result would change it.
 - State the goal as something that can be measured.
 - Use everyday words. Spell out abbreviations. Keep source and quote IDs off the tree.
 - Write each opportunity the way a customer would say it, with how many people said it.
 - Lay the tree out top down: outcome, broad opportunities, narrower opportunities, solutions, then experiments stacked vertically under each solution.
 - For each solution show proof today, proof needed to build and why that much. For each experiment show what to try, keep going if, stop if.
 
-If a Figma connector is available, load its required skills, then create a FigJam file with the decision box and tree on top and a separate evidence area below or beside it. The evidence area holds every source ID processed, each quote (ID, speaker placeholder, date, short quote, link), the labels and rules, coverage limits, the out of 10 confidence rubric from step 6 and the change log. Screenshot the board and fix cut-off text or crossing connectors. Figma limits connector calls on some plans and seats, so batch changes and say so if a limit stops the work.
+If a Figma connector is available, load its required skills, then create a FigJam file with the tree on top and a separate evidence area below or beside it. The evidence area holds every source ID processed, each quote (ID, speaker placeholder, date, short quote, link), the labels and rules, coverage limits, the out of 10 confidence rubric from step 6 and the change log. Screenshot the board and fix cut-off text or crossing connectors. Figma limits connector calls on some plans and seats, so batch changes and say so if a limit stops the work.
 
 Without Figma, give the same tree and key as a document.
 

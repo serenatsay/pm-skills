@@ -38,7 +38,7 @@ Give each source an ID. Tag each source with a type: interview, public feedback,
 
 Applies to private material such as transcripts and tickets.
 
-Before starting, tell the user that doing this here means Claude reads the raw text. Anything that must not leave their computer has to be redacted locally first. Ask whether participants agreed to this use.
+Before starting, tell the user that doing this here means the AI model reads the raw text. Anything that must not leave their computer has to be redacted locally first. Ask whether participants agreed to this use.
 
 1. Find structured identifiers: emails, phone numbers, addresses, account and ID numbers.
 2. Find names, companies and other details that could identify someone in context (a rare job title, a specific deal).
@@ -76,7 +76,7 @@ Show the opportunities, recommend a target with the reason and the closest alter
 Draft solutions only if at least 3 independent people describe the target problem (default; the user can change it). Otherwise stop here and give a research plan: who to talk to, what is still unknown, what result means continue and what result means drop it.
 
 Give the target about three distinct ideas. Score each out of 10 on how strong the evidence is that it will work, loosely following Gilad's Confidence Meter:
-- up to 0.1: opinion, including ideas Claude or the team came up with
+- up to 0.1: opinion, including ideas you or the team came up with
 - 0.1 to 0.5: assessment such as estimates and reviews
 - 0.5 to 3: data (anecdotes 1.0 or less, market data 1.0 to 3.0)
 - above 3: only with real test results

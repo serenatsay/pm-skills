@@ -1,0 +1,12 @@
+interface:
+  display_name: "Discovery Opportunity Tree"
+  short_description: "Decide what is worth building from customer evidence"
+  default_prompt: "Use $discovery-opportunity-tree on the attached research. Start a new board."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "figma"
+      description: "Figma MCP server, used to build the FigJam board"
+      transport: "streamable_http"
+      url: "https://mcp.figma.com/mcp"

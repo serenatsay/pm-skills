@@ -1,6 +1,6 @@
 # pm-skills
 
-Claude skills for product management work.
+Agent skills for product management work, usable in Claude and Codex.
 
 ## discovery-opportunity-tree
 
@@ -21,7 +21,11 @@ The tree follows Teresa Torres' opportunity solution tree. Confidence scoring lo
 
 ### How to use it
 
-**Install.** For Claude Code, copy the `skills/discovery-opportunity-tree` folder into `~/.claude/skills/`. In the Claude app, add it as a skill if your plan and organization allow that.
+**Install.**
+
+- Claude Code: copy the `skills/discovery-opportunity-tree` folder into `~/.claude/skills/`.
+- Claude app: add it as a skill if your plan and organization allow that.
+- Codex: copy the same folder into `~/.agents/skills/`. To build FigJam boards, install the Figma plugin in the Codex app, or in the CLI run `codex mcp add figma --url https://mcp.figma.com/mcp`. Start it by typing `$discovery-opportunity-tree`, and restart Codex if it does not appear.
 
 **Start a new tree.** Attach or paste your material and say:
 
@@ -42,5 +46,5 @@ It shows what would change and waits for your approval.
 
 **Before you start**
 
-- Claude reads the raw files before redacting them. Remove anything that must not reach Claude on your own computer first.
+- The AI model reads the raw files before redacting them. Remove anything it must not see on your own computer first.
 - Check quotes and redactions yourself before sharing.

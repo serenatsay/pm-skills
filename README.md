@@ -15,7 +15,7 @@ Best used to decide what is worth building before you commit. It turns interview
 
 The tree follows Teresa Torres' opportunity solution tree. Confidence scoring loosely follows Itamar Gilad's Confidence Meter.
 
-### MOCK FigJam Diagram
+### Example (mock)
 
 ![Example opportunity solution tree with evidence key, confidence rubric and change log](docs/opportunity-tree-example.jpg)
 

@@ -19,14 +19,14 @@ Before changing anything, read the board and its comments if the tools allow. Th
 
 - Process only new sources. Skip any already in the key and say which.
 - Keep existing source, speaker and quote IDs. Number new ones after the highest used. Never reuse an ID.
-- Ask whether any new source comes from someone already on the board. If so, reuse that placeholder so the person counts once. If nobody knows, mark it "possibly repeat" and do not let it be the reason a flag clears.
+- Ask whether any new source comes from someone already on the board. If so, reuse that placeholder so the person counts once. If nobody knows, mark it "possibly repeat" and do not let it be the reason a label clears.
 - Redact new material (step 2) before adding it.
 - Attach quotes to an existing opportunity only when the need is the same. Otherwise propose a new one.
-- Recheck every flag and durable or one-off label against all evidence and today's date.
+- Recheck every label against all evidence and today's date.
 - Keep the user's manual edits. Update boxes in place so comments stay attached. Do not delete or merge boxes without approval.
 - Do not change a score unless new evidence bears on that idea or a test result came in.
 
-Then show what changed (quotes added, new opportunities, flags or labels that moved, counter-evidence, whether the recommended target would differ) and wait for approval before writing to the board. Add a dated line to a change log on the board.
+Then show what changed (quotes added, new opportunities, labels that moved, counter-evidence, whether the recommended target would differ) and wait for approval before writing to the board. Add a dated line to a change log on the board.
 
 ## 1. Collect sources
 
@@ -55,21 +55,25 @@ Give each quote an ID, the redacted speaker or reviewer, source type, date writt
 
 Propose one outcome and label it proposed until the user confirms it. Phrase each opportunity as a customer need or pain, not a feature. Do not merge different needs to make evidence look stronger.
 
-For each opportunity list its quote IDs with dates, and flag:
-- THIN: fewer than 2 independent people. Several quotes from one person count once.
-- STALE: newest quote more than 12 months old (default; the user can change it). Check whether the product has changed since.
-- SYNTHETIC: synthetic material counts as zero evidence.
-- COUNTER-EVIDENCE: note sources that contradict it.
+For each opportunity record its quote IDs with dates in the evidence area, and label it in plain words:
+- "Only 1 person said this": fewer than 2 independent people. Several quotes from one person count once.
+- "Evidence is over a year old": newest quote more than 12 months old (default; the user can change it). Check whether the product has changed since.
+- "Made-up data, does not count": synthetic material counts as zero evidence.
+- "Some people disagree": sources that contradict it.
+
+Layer the opportunities: at most 3 broad ones under the outcome, each broken into up to 3 narrower ones when the evidence supports it. Do not invent narrower ones to fill the shape. Count independent people at each level, and the target is one of the narrowest. List anything left over in one "Parked, not enough evidence yet" line.
 
 Praise that shows a need is already well served is not an open opportunity.
 
-Separate durable needs from one-off requests. Label a need durable only when independent people describe the same underlying problem, ideally in different contexts or at different times. Label a request from a single person or tied to a single deal, setup or incident as one-off for now. Keep it visible, say what evidence would change the label, and do not count repeated asks from the same account as separate support. Treat the label as a judgment call, not a fact.
+Separate repeated needs from one-off requests. Label a need "repeated" only when independent people describe the same underlying problem, ideally in different contexts or at different times. Label a request from a single person or tied to a single deal, setup or incident as "one-off so far". Keep it visible, say what evidence would change the label, and do not count repeated asks from the same account as separate support. Treat the label as a judgment call, not a fact.
 
 ## 5. Stop for approval
 
 Show the opportunities, recommend a target with the reason and the closest alternative, and say which ones not to pursue now and what that gives up. Then wait. The user chooses.
 
 ## 6. Solutions and tests
+
+Draft solutions only if at least 3 independent people describe the target problem (default; the user can change it). Otherwise stop here and give a research plan: who to talk to, what is still unknown, what result means continue and what result means drop it.
 
 Give the target about three distinct ideas. Score each out of 10 on how strong the evidence is that it will work, loosely following Gilad's Confidence Meter:
 - up to 0.1: opinion, including ideas Claude or the team came up with
@@ -79,9 +83,27 @@ Give the target about three distinct ideas. Score each out of 10 on how strong t
 
 Evidence that a problem exists is not evidence that a given solution works. Say the scores are judgment calls. Write each idea as a testable hypothesis, with the result that would disprove it, and give it the cheapest next test that would change the score.
 
+### Evidence needed to build
+
+There is no single cutoff. Give each idea a target score based on the cost of building it in full, how risky it is and the user's risk tolerance, and ask the user about the last one. As a guide, loosely after Gilad:
+- very cheap, low risk, easy to reverse: assessment (0.1 to 0.5) can be enough
+- very low effort and low risk: anecdotes (up to 1.0)
+- incremental feature: market data (1.0 to 3.0), with close tracking and quick rollback
+- most other ideas, and anything costly or risky: tests (above 3)
+
+Never recommend building on opinion alone. Show current and target score side by side, with one plain sentence saying why the target is that high or low: what it costs to build, what goes wrong if it works badly and whether it can be undone. Technical difficulty alone does not set the target. To close the gap, name the assumption that would sink the idea and the cheapest way to test it. Set the pass and fail bar before the test runs. Let scores go down as well as up. Stop testing once the critical assumptions hold; certainty is not the goal.
+
 ## 7. Build the board
 
-If a Figma connector is available, load its required skills, then create a FigJam file containing the tree, a change log and an evidence key that lists every source ID processed and each quote (ID, speaker placeholder, date, short quote, link, flags, rules, coverage limits). Add a confidence rubric panel showing the out of 10 bands from step 6, so readers can check each score. Color thin opportunities. Screenshot the board and fix cut-off text or crossing connectors.
+Write for someone who has not seen the research:
+- Start with a decision box: what to do next, and what result would change it.
+- State the goal as something that can be measured.
+- Use everyday words. Spell out abbreviations. Keep source and quote IDs off the tree.
+- Write each opportunity the way a customer would say it, with how many people said it.
+- Lay the tree out top down: outcome, broad opportunities, narrower opportunities, solutions, then experiments stacked vertically under each solution.
+- For each solution show proof today, proof needed to build and why that much. For each experiment show what to try, keep going if, stop if.
+
+If a Figma connector is available, load its required skills, then create a FigJam file with the decision box and tree on top and a separate evidence area below or beside it. The evidence area holds every source ID processed, each quote (ID, speaker placeholder, date, short quote, link), the labels and rules, coverage limits, the out of 10 confidence rubric from step 6 and the change log. Screenshot the board and fix cut-off text or crossing connectors. Figma limits connector calls on some plans and seats, so batch changes and say so if a limit stops the work.
 
 Without Figma, give the same tree and key as a document.
 
@@ -89,6 +111,6 @@ Only redacted text goes on the board. Confirm with the user before putting priva
 
 ## 8. Check and report
 
-Check every quote, date and reviewer count against the source. Report in a few lines: the link, how weak or strong the evidence is, what was not covered, and the decision needed. Frame work about another company as an outside-in hypothesis, not a diagnosis.
+Check every quote, date and reviewer count against the source. Reread the board as a newcomer and replace any jargon. Report in a few lines: the link, how weak or strong the evidence is, what was not covered, and the decision needed. Frame work about another company as an outside-in hypothesis, not a diagnosis.
 
 If the chosen idea uses AI, offer to take it into evaluation design: failure modes, scoring rubric, test cases and launch bar.

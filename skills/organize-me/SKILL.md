@@ -46,13 +46,13 @@ Example: `Research/expenses-app/interview/2026-12-08_jane-doe_interview.txt`
 
 ## 4. Show the plan and wait
 
-Show a table: current file, new path, date, name, type, and anything guessed or unknown. Also list duplicates and skipped files. Wait for the user to approve or correct it. Create or copy nothing before that.
+Show a table: current file, new path, date, name, type, consent, and anything guessed or unknown. Ask whether the people in these files agreed to this use; one answer can cover several files. Record "unknown" if the user does not say. Also list duplicates and skipped files. Wait for the user to approve or correct it. Create or copy nothing before that.
 
 ## 5. File and log
 
 - Copy by default. Move only if the user asks.
 - Never overwrite or delete a file.
-- Compare file content (a hash) with the log. Skip anything already filed and say so.
+- Compare file content (a hash) with the log and with the other files in this batch. File identical content once, skip the rest and say so.
 
 Add one row per file to `log.csv`, keeping existing rows:
 

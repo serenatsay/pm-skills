@@ -59,7 +59,7 @@ Change nothing else in a quote. Do not keep the placeholder-to-name mapping in a
 
 ## 3. Extract quotes
 
-Give each quote an ID, the redacted speaker or reviewer, source type, date written like "Dec 2025", and a link or transcript location. Copy wording exactly. If only a summary exists, label it a summary, not a quote. Verify secondhand claims at the original source or leave them out.
+Give each quote an ID, the redacted speaker or reviewer, source type, date written like "Dec 2025", and a link or transcript location. Copy wording exactly. If the date is not known, write "date unknown", ask the user once whether they can supply it, and do not treat the quote as recent. If only a summary exists, label it a summary, not a quote. Verify secondhand claims at the original source or leave them out.
 
 ## 4. Form opportunities
 
@@ -68,6 +68,7 @@ Propose one outcome and label it proposed until the user confirms it. Phrase eac
 For each opportunity record its quote IDs with dates in the evidence area, and label it in plain words:
 - "Only 1 person said this": fewer than 2 independent people. Several quotes from one person count once.
 - "Evidence is over a year old": newest quote more than 12 months old (default; the user can change it). Check whether the product has changed since.
+- "Date unknown": none of its quotes has a known date within the last 12 months and at least one is undated.
 - "Made-up data, does not count": synthetic material counts as zero evidence.
 - "Some people disagree": sources that contradict it.
 
@@ -93,7 +94,7 @@ Give the target about three distinct ideas. Score each out of 10 on how strong t
 - 0.5 to 3: data (anecdotes 1.0 or less, market data 1.0 to 3.0)
 - above 3: only with real test results
 
-Evidence that a problem exists is not evidence that a given solution works. Say the scores are judgment calls. Write each idea as a testable hypothesis, with the result that would disprove it, and give it the cheapest next test that would change the score.
+Evidence that a problem exists is not evidence that a given solution works. A customer asking for a solution is an anecdote: score a single request no higher than 0.5, and lower it if others say it would not help. Say the scores are judgment calls. Write each idea as a testable hypothesis, with the result that would disprove it, and give it the cheapest next test that would change the score.
 
 ### Evidence needed to build
 

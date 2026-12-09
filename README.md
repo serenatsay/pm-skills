@@ -48,3 +48,19 @@ It shows what would change and waits for your approval.
 
 - The AI model reads the raw files before redacting them. Remove anything it must not see on your own computer first.
 - Check quotes and redactions yourself before sharing.
+
+## organize-me
+
+[SKILL.md](skills/organize-me/SKILL.md)
+
+Files transcripts, call notes and feedback on your computer as `YYYY-MM-DD_name_type`, in folders by project and type, with a `log.csv` of files and a `snippets.csv` of quotes for later analysis.
+
+- Shows the filing plan and waits for your approval
+- Copies by default and never overwrites or deletes
+- Marks unknown dates and names instead of guessing
+- Skips files already logged
+- Can pull exact quotes, tagged by kind and topic, each traceable to its file
+
+It needs access to your files, for example in Claude Code or Codex. Install it the same way as above, using the `skills/organize-me` folder. File names and the log contain real names, so keep the library private.
+
+**With the tree skill:** run `organize-me` after new interviews, then give `discovery-opportunity-tree` the project folder. The tree skill also works on its own with pasted or attached material.

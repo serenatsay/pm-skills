@@ -1,0 +1,4 @@
+interface:
+  display_name: "Organize Me"
+  short_description: "File and log research transcripts by date and name"
+  default_prompt: "Use $organize-me to organize the transcripts in a folder I choose."

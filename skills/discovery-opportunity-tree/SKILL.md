@@ -34,6 +34,16 @@ Accept pasted or attached transcripts, notes, support tickets, public reviews, o
 
 Give each source an ID. Tag each source with a type: interview, public feedback, product data, or synthetic. Record its date and, for public items, its link. Set aside items about a different company or product and report how many.
 
+### Starting from an organize-me folder
+
+If the user gives a project folder containing `log.csv` and `snippets.csv`, use them:
+- Use log ids as source IDs and snippet ids as quote IDs. Use the person codes to count independent people.
+- Skip files with consent "no". Ask about "unknown" before using them.
+- When updating a board, add only snippet ids it does not already list.
+- Check each quote against its source file before using it. A leading apostrophe added for spreadsheets is not part of the quote.
+- Say which logged files have no quotes yet, and ask whether to read them in full or leave them out.
+- The log, file names and quotes can contain real names. Redact quotes (step 2), and never put names, file names or paths on a board or in a shared document.
+
 ## 2. Redact before saving anything
 
 Applies to private material such as transcripts and tickets.
@@ -72,6 +82,8 @@ Separate repeated needs from one-off requests. Label a need "repeated" only when
 Show the opportunities, recommend a target with the reason and the closest alternative, and say which ones not to pursue now and what that gives up. Then wait. The user chooses.
 
 ## 6. Solutions and tests
+
+If you worked from extracted quotes, first reread the full files behind the chosen target, and search the project's other files for remarks on the same topic. Extraction can miss things, especially disagreement. Report what you find and update the counts before going on.
 
 Draft solutions only if at least 3 independent people describe the target problem (default; the user can change it). Otherwise stop here and give a research plan: who to talk to, what is still unknown, what result means continue and what result means drop it.
 

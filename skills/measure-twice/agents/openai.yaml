@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measure Twice"
+  short_description: "Spec and mock up a project before building it"
+  default_prompt: "Use $measure-twice to help me build a new project. Start by interviewing me."

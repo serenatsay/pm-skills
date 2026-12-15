@@ -64,3 +64,20 @@ Files transcripts, call notes and feedback on your computer as `YYYY-MM-DD_name_
 It needs access to your files, for example in Claude Code or Codex. Install it the same way as above, using the `skills/organize-me` folder. File names and the log contain real names, so keep the library private.
 
 **With the tree skill:** run `organize-me` after new interviews, then give `discovery-opportunity-tree` the project folder. The tree skill also works on its own with pasted or attached material.
+
+## measure-twice
+
+[SKILL.md](skills/measure-twice/SKILL.md)
+
+For building a complex new project with agents, so the big decisions get made before the code exists.
+
+- Interviews you into a spec
+- Iterates on clickable HTML mockups until they feel right
+- Builds in small pieces and checks each one by running it
+- Recommends starting over when the build drifts too far, and never deletes work without your OK
+
+It needs to write and run files, for example in Claude Code or Codex. Install it the same way as above, using the `skills/measure-twice` folder, and say:
+
+> Use measure-twice to help me build [idea].
+
+Based on a workflow posted by Thariq (trq212).
